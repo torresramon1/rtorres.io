@@ -36,21 +36,21 @@ const pages = [
   {
     file: "index.md",
     nav: "Home",
-    title: "Ramon Torres",
+    title: "Ramón Torres",
     description:
-      "Ramon Torres is a Computer Science PhD student at UC Santa Cruz researching privacy, Tor, internet measurement, and censorship circumvention.",
+      "Ramón Torres is a Computer Science PhD student at UC Santa Cruz researching privacy, Tor, internet measurement, and censorship circumvention.",
   },
   {
     file: "teaching.md",
     nav: "Teaching",
-    title: "Teaching · Ramon Torres",
-    description: "Courses Ramon Torres has taught or TA'd at UC Santa Cruz.",
+    title: "Teaching · Ramón Torres",
+    description: "Courses Ramón Torres has taught or TA'd at UC Santa Cruz.",
   },
   {
     file: "publications.md",
     nav: "Publications",
-    title: "Publications · Ramon Torres",
-    description: "Publications by Ramon Torres, PhD student at UC Santa Cruz.",
+    title: "Publications · Ramón Torres",
+    description: "Publications by Ramón Torres, PhD student at UC Santa Cruz.",
   },
 ];
 
@@ -80,7 +80,7 @@ const blockedBots = [
 const personJsonLd = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Ramon Torres",
+  name: "Ramón Torres",
   url: `${siteUrl}/`,
   image: `${siteUrl}/images/profile.jpg`,
   jobTitle: "PhD Student",
@@ -89,7 +89,7 @@ const personJsonLd = JSON.stringify({
   sameAs: ["https://linkedin.com/in/ramonTorres25"],
 });
 
-const siteFooter = `Ramon Torres · <a href="mailto:rtorre25@ucsc.edu">Email</a> · <a href="https://linkedin.com/in/ramonTorres25">LinkedIn</a>`;
+const siteFooter = `Ramón Torres · <a href="mailto:rtorre25@ucsc.edu">Email</a> · <a href="https://linkedin.com/in/ramonTorres25">LinkedIn</a>`;
 
 // Footer stats line: page weight and an estimated CO2e per visit, using the
 // Sustainable Web Design Model v4 (what websitecarbon.com uses). Energy per

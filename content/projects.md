@@ -7,7 +7,7 @@ to reduce Tor's carbon footprint.
 Tags: Tor, Sustainability, Privacy, Networks, Measurement
 
 ### Geodifference Measurements
-RANDLab (UCSC) · Planning
+RANDLab (UCSC) · In Progress
 
 We run various open source internet measurement tools through residential proxies to understand 
 how websites serve users across different geolocations.

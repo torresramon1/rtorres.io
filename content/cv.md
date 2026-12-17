@@ -1,6 +1,6 @@
 # Curriculum Vitae
 
-Ramon Torres · PhD Student
+Ramón Torres · PhD Student
 
 [rtorre25@ucsc.edu](mailto:rtorre25@ucsc.edu) · [rtorres.io](https://rtorres.io)
 
