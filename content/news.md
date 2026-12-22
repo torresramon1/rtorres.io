@@ -1,7 +1,15 @@
 # News
+- **Dec 2026** - Green Onion rejected from NSDI 27' cycle 2. :/
 
-- **Sep 2026** — TA for CSE 156 (Network Programming) at UC Santa Cruz.
-- **Sep 2025** — TA for CSE 150 (Introduction to Computer Networks) at UC Santa Cruz.
+- **Nov 2026** — Presented on behalf of [Mohammed](https://momodawoud.github.io/) at CCS 26'.
+
+- **Nov 2026** - Presented Green Onion to Tor All Hands Meeting.
+
+- **Oct 2026** - Guest Lecture for CSE 253: Network Security at UCSC.
+
+- **Aug 2026** - Mentored a LAMAT student at UCSC.
+
+- **Sep 2025** — Started PhD! :)
 
 <!-- Add new items at the top of the list above, newest first:
 - **Mon YYYY** — What happened, with [a link](https://...) if there is one.
