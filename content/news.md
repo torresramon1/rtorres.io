@@ -1,7 +1,7 @@
 # News
-- **Dec 2026** - Green Onion rejected from NSDI 27' cycle 2. :/
+- **Dec 2026** - Green Onion rejected from NSDI 2027 cycle 2. :/
 
-- **Nov 2026** — Presented on behalf of [Mohammed](https://momodawoud.github.io/) at CCS 26'.
+- **Nov 2026** — Presented on behalf of [Mohammed](https://momodawoud.github.io/) at CCS 2026.
 
 - **Nov 2026** - Presented Green Onion to Tor All Hands Meeting.
 
