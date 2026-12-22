@@ -1,13 +1,13 @@
 # News
-- **Dec 2026** - Green Onion rejected from NSDI 2027. :/
+- **Dec 2026** — Green Onion rejected from NSDI 2027. :/
 
 - **Nov 2026** — Presented on behalf of [Mohamed](https://momodawoud.github.io/) at CCS 2026.
 
-- **Nov 2026** - Presented Green Onion to Tor All Hands Meeting.
+- **Nov 2026** — Presented Green Onion to Tor All Hands Meeting.
 
-- **Oct 2026** - Guest Lecture for CSE 253: Network Security at UCSC.
+- **Oct 2026** — Guest Lecture for CSE 253: Network Security at UCSC.
 
-- **Aug 2026** - Mentored a LAMAT student at UCSC.
+- **Aug 2026** — Mentored a LAMAT student at UCSC.
 
 - **Sep 2025** — Started PhD! :)
 
