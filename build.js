@@ -41,12 +41,6 @@ const pages = [
       "Ramón Torres is a Computer Science PhD student at UC Santa Cruz researching privacy, Tor, internet measurement, and censorship circumvention.",
   },
   {
-    file: "news.md",
-    nav: "News",
-    title: "News · Ramón Torres",
-    description: "News and updates from Ramón Torres, PhD student at UC Santa Cruz.",
-  },
-  {
     file: "teaching.md",
     nav: "Teaching",
     title: "Teaching · Ramón Torres",
@@ -57,6 +51,12 @@ const pages = [
     nav: "Publications",
     title: "Publications · Ramón Torres",
     description: "Publications by Ramón Torres, PhD student at UC Santa Cruz.",
+  },
+  {
+    file: "news.md",
+    nav: "News",
+    title: "News · Ramón Torres",
+    description: "News and updates from Ramón Torres, PhD student at UC Santa Cruz.",
   },
 ];
 
